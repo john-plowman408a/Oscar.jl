@@ -1,19 +1,7 @@
-using Documenter, Oscar, DocumenterMarkdown
-
-makedocs(
-         format   = Documenter.HTML(),
-#         format   = Markdown(),
-         sitename = "Oscar.jl",
-         modules = [Oscar],
-         clean = true,
-         doctest = false,
-         pages    = [
-             "index.md",
-             "Rings" => [ "Rings/integer.md",
-			  "Rings/rational.md"],
-             "Groups" => [ "Groups/groups.md" ]
-         ]
-)
+using Oscar
+local_build = false
+bla = normpath(joinpath(dirname(pathof(Oscar)), "..", "docs", "make_work.jl"))
+include(bla)
 
 #deploydocs(
 #   julia = "1.3",
@@ -29,6 +17,8 @@ deploydocs(
 #  deps = Deps.pip("pymdown-extensions", "pygments", "mkdocs", "python-markdown-math", "mkdocs-material", "mkdocs-cinder"),
    deps = nothing,
    target = "build",
+   push_preview = true,
 #  make = () -> run(`mkdocs build`),
    make = nothing
 )
+
