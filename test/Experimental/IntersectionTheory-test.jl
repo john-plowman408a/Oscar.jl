@@ -86,7 +86,7 @@ end
   @test pullback(v, P5.point) == 0
   @test v.pushforward(h) == 2H^4
   @test pushforward(v, P2.point) == P5.point
-  @test -v.T == bundle(P2, 3, 1 + 9h + 30h^2) # normal bundle
+  @test -v.T == abstract_bundleP2, 3, 1 + 9h + 30h^2) # normal bundle
 
   # test that hom works for product
   P, Q = proj(1), proj(1)
@@ -127,8 +127,8 @@ end
   @test h^3 == 0
   @test P2.point == h^2
   @test S == OO(P2, -1)
-  @test Q == bundle(P2, 2, 1 + h + h^2)
-  @test Q == bundle(P2, 2 + h - QQ(1//2)*h^2)
+  @test Q == abstract_bundleP2, 2, 1 + h + h^2)
+  @test Q == abstract_bundleP2, 2 + h - QQ(1//2)*h^2)
   @test hom(S, Q) == P2.T
   @test euler(P2) == 3
   @test chern(P2) == 1 + 3h + 3h^2
