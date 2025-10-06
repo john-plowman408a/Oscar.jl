@@ -132,3 +132,5 @@ augmented_chow_ring(M::Matroid)
 quantum_symmetric_group(n::Int)
 quantum_automorphism_group(M::Matroid, structure::Symbol)
 ```
+
+<!-- Auto-update: 2025-10-07T03:24:17.802031 -->
