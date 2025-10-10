@@ -16,3 +16,5 @@ purpose.
 algebraic_closure(F::T) where T <: FinField
 ext_of_degree
 ```
+
+<!-- Auto-update: 2025-10-10T12:36:07.621271 -->
